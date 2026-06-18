@@ -198,7 +198,7 @@ GEMINI_API_KEY=<your-gemini-api-key>
 ### Running the App
 
 ```bash
-poetry run fastapi dev \\src\\suvyay\\main.py
+poetry run fastapi dev .\src\suvyay\main.py
 ```
 
 The API will be available at `http://127.0.0.1:8000`.
