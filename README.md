@@ -188,6 +188,11 @@ RATE_LIMIT_PER_MINUTE=50
 GEMINI_API_KEY=<your-gemini-api-key>
 ```
 
+A sample `.env.example` file is included in the repository.
+
+Copy it to create your local `.env` file, then update the values as required for your environment.
+
+
 > **Tip:** Generate secure secrets quickly with:
 > ```bash
 > python -c "import secrets; print(secrets.token_hex(32))"
