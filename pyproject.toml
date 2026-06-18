@@ -1,0 +1,32 @@
+[project]
+name = "suvyay"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Atharva Varule",email = "athrvarule@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard] (>=0.137.1,<0.138.0)",
+    "uvicorn (>=0.49.0,<0.50.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "slowapi (==0.1.9) ; python_version >= \"3.14\" and python_version < \"4.0\"",
+    "sqlalchemy (>=2.0.51,<3.0.0)",
+    "psycopg2 (>=2.9.12,<3.0.0)",
+    "google-genai (>=2.8.0,<3.0.0)",
+    "python-jose[cryptography] (>=3.5.0,<4.0.0)",
+    "argon2-cffi (>=25.1.0,<26.0.0)",
+    "pydantic[email] (>=2.13.4,<3.0.0)",
+    "python-multipart (>=0.0.32,<0.0.33)"
+]
+
+[tool.fastapi]
+entrypoint = "src.suvyay.main:app"
+
+[tool.poetry]
+packages = [{include = "suvyay", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
