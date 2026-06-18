@@ -117,22 +117,16 @@ git clone https://github.com/alvarule/suvyay.git
 cd suvyay
 ```
 
-**2. Create and activate a virtual environment**
+**2. Install Poetry (if not already installed) and verify installation:**
 
 ```bash
-python -m venv venv
-
-# On macOS/Linux
-source venv/bin/activate
-
-# On Windows
-venv\Scripts\activate
+poetry --version
 ```
 
 **3. Install dependencies**
 
 ```bash
-pip install -r requirements.txt
+poetry install
 ```
 
 ---
@@ -204,7 +198,7 @@ GEMINI_API_KEY=<your-gemini-api-key>
 ### Running the App
 
 ```bash
-uvicorn src.main:app --reload
+poetry run fastapi dev \\src\\suvyay\\main.py
 ```
 
 The API will be available at `http://127.0.0.1:8000`.
